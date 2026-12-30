@@ -28,12 +28,11 @@ Profissional de engenharia de software com foco em desenvolvimento back-end, int
 
 | Project | Focus |
 | --- | --- |
+| [FatorR](https://github.com/Fernandak/FatorR) | Java 25 tax-monitoring product: calculation engine, explainable API, risk panel |
 | [techManage](https://github.com/Fernandak/techManage) | Software engineering and testing |
 | [E-commerce](https://github.com/Fernandak/E-commerce) | Distributed services |
 | [ProductAPI](https://github.com/Fernandak/ProductAPI) | REST integration |
 | [gerenciador](https://github.com/Fernandak/gerenciador) | MVC application |
-| [FatorR](https://github.com/Fernandak/FatorR) | Early-stage product discovery |
 
 *Engineering today. Architecting tomorrow.*
 
-<!-- Draft for human review; verify certification links and any additional professional claims before publication. -->
